@@ -1,0 +1,6 @@
+
+body{font-family:Arial,sans-serif;background:#111;color:white;text-align:center;margin:0}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center}
+.carousel{display:flex;gap:10px;overflow:auto;padding:20px}
+.carousel img{width:220px;height:300px;object-fit:cover;border-radius:15px}
+.poem,.letter{padding:40px}
